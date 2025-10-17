@@ -1,0 +1,15 @@
+main: lv.id.bonne.customadvancementtrigger.CustomAdvancementTrigger
+bootstrapper: lv.id.bonne.customadvancementtrigger.CustomAdvancementTriggerBootstrap
+load: POSTWORLD
+
+name: CustomAdvancementTrigger
+version: ${pluginVersion}
+api-version: ${apiVersion}
+description: A plugin that triggers advancements via code.
+
+dependencies:
+  server:
+    AnimalPenPlugin:
+      load: BEFORE
+      required: true
+      join-classpath: true
